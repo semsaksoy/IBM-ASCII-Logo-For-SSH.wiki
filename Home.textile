@@ -1,9 +1,4 @@
-Welcome to the IBM-ASCII-Logo-For-SSH wiki!
-
-
-
-`net view 172.16.201.8`.force_encoding("UTF-8").split("\n")[4..-2].map do |s|
+`net view 172.16.201.8`.encode("UTF-8", "Windows-1254").split("\n")[4..-2].map do |s|
   s.split("\s\s\s").select { |t| !t.empty? }.map { |t| t.strip }.first
 end
-
 
